@@ -1,5 +1,5 @@
 context:
-  version: "26.4.4"
+  version: "26.4.5"
 
 package:
   name: vpl-gpu-rt
@@ -7,13 +7,13 @@ package:
 
 source:
   url: https://github.com/intel/vpl-gpu-rt/archive/refs/tags/intel-onevpl-${{ version }}.tar.gz
-  sha256: a11cc8e32b5b708fe5bc9e2152526c79a143cb3906c7a81601eb713879c81d49
+  sha256: 79360ee8875ec1045450ec2ed9c620bba6bf97abde62b1271768927974987089
 
 build:
   skip:
     - win
     - osx
-  number: 1
+  number: 0
 
 requirements:
   build:
